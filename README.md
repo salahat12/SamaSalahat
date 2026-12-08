@@ -1,153 +1,41 @@
-<h1 align="center">Hi 👋, I'm Sama Salahat</h1>
+<h1 align="center">Hi, I'm Sama Salahat</h1>
 
-<h3 align="center">Computer Science Student | Backend & Full-Stack Developer</h3>
-
-<p align="center">
-  <a href="https://github.com/salahat12">
-    <img src="https://komarev.com/ghpvc/?username=salahat12&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
-</p>
+<h3 align="center">Computer Science student at Arab American University (graduating 2027) | Backend development with Python and SQL</h3>
 
 ---
 
-## 👩‍💻 About Me
+## About me
 
-I'm a **Computer Science student at Arab American University (AAUP)** with a strong interest in **Backend Development, Full-Stack Development, Software Engineering, and Databases**.
+I'm a Computer Science student in Ramallah, Palestine. I'm most interested in backend development and software engineering, and I'm also learning machine learning and data analysis.
 
-* 🔭 Currently building **Web Development Projects** using React, Node.js, and REST APIs
-* 🌱 Currently improving my skills in **Backend Development, Advanced JavaScript, Databases, and System Design**
-* 🧩 Interested in **OOP, Data Structures, Algorithms, Design Patterns, and Software Architecture**
-* 🔐 Learning about **Authentication, Authorization, JWT, and secure API development**
-* 🤝 Open to collaborating on **Backend and Full-Stack projects**
-* 💡 I enjoy turning ideas into practical and user-friendly applications
-* 🚀 Always learning, building, and improving
+- Completed 150 hours of backend training at Asal (Aug-Sep 2026): Python, HTTP, databases, SOLID and design patterns, Git, data pipelines.
+- Completed a virtual AI internship at DecodeLabs (May-Jun 2026): four small scikit-learn projects.
+- Currently building a store API with FastAPI (early stage: it creates users; password hashing, login and products are next).
+- Looking for an internship or junior role in Ramallah or remote.
 
----
+## Projects
 
-## 🌐 Connect With Me
+| Project | Stack | Notes |
+|---|---|---|
+| [Student Academic Management System](https://github.com/salahat12/StudentAcademicManagementSystem-) | Python, tkinter, SQLite | Students, courses and marks; console menu plus a small GUI |
+| [E-commerce API (in progress)](https://github.com/salahat12/e-commerce-api-fastapi) | FastAPI, SQLAlchemy, MySQL | Early stage: can create users |
+| [MyStore](https://github.com/salahat12/MyStore) | Angular 17, TypeScript | Store front end with cart and checkout |
+| [Expense Tracker](https://github.com/salahat12/expense-tracker) | JavaScript, HTML, CSS | Course project: front end using a REST API |
+| [Hierarchical 3D Space Shuttle](https://github.com/salahat12/Hierarchical-WebGL-SpaceShuttle) | WebGL, GLSL | Graphics course project |
+| [C++ Algorithms](https://github.com/salahat12/cpp-algorithms) | C++ | Brute-force TSP and assignment problem |
+| [Sentiment Analysis (NLP)](https://github.com/salahat12/Sentiment-Analysis---NLP-TF-IDF-Naive-Bayes-75-accuracy-) | Python, scikit-learn | TF-IDF and Naive Bayes |
+| [Tech-Stack Recommender](https://github.com/salahat12/Tech-Stack-Recommender---TF-IDF-Cosine-Similarity) | Python, scikit-learn | TF-IDF and cosine similarity |
+| [KNN Classification](https://github.com/salahat12/-Data-Classification-with-KNN) | Python, scikit-learn | K-nearest neighbours |
 
-<p align="left">
-<a href="https://www.linkedin.com/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+These are learning projects, not production systems.
 
-<a href="https://instagram.com/salahat.sama" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
+## Skills
 
-<a href="mailto:samasalahat66@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+**Main:** Python, SQL (MySQL, SQLite), C++, Git and GitHub
+**Also used:** Java, JavaScript, TypeScript, Angular, scikit-learn, pandas
+**Learning:** FastAPI authentication, testing with pytest, SQL beyond the basics
 
-<a href="https://discord.com/" target="_blank">
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-</a>
-</p>
+## Contact
 
----
-
-## 💻 Tech Stack
-
-### 👨‍💻 Programming Languages
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
-</p>
-
-### 🌐 Web Development
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-</p>
-
-### 🗄️ Databases & APIs
-
-<p>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
-
-### 🧠 Software Engineering
-
-<p>
-<img src="https://img.shields.io/badge/OOP-007396?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Structures-4B0082?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Algorithms-FF6F00?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Design_Patterns-6A1B9A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/System_Design-37474F?style=for-the-badge"/>
-</p>
-
-### 🛠️ Tools
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🎓 Student Academic Management System
-
-**Python • OOP • SQLite • Tkinter**
-
-A desktop application designed to manage student academic information, courses, and academic records with database integration.
-
-### 🎟️ Event Ticket System
-
-**Python • OOP • REST API**
-
-A software system for managing events and tickets, designed with modular architecture and object-oriented principles.
-
-### 📊 Data Analytics & Visualization
-
-**Python • Pandas • SQL • R • Power BI**
-
-Data analysis and visualization projects focused on extracting insights from real-world datasets.
-
----
-
-## 📚 Currently Learning
-
-```text
-Backend Development
-        ↓
-Node.js + Express
-        ↓
-REST APIs
-        ↓
-Authentication & Authorization
-        ↓
-Databases & SQL
-        ↓
-System Design
-        ↓
-Scalable Backend Applications
-```
-
----
-
-## 📊 GitHub Stats
-
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=salahat12&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+- LinkedIn: [linkedin.com/in/sama-salahat](https://www.linkedin.com/in/sama-salahat)
+- Email: [samasalahat66@gmail.com](mailto:samasalahat66@gmail.com)
